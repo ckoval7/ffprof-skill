@@ -20,8 +20,8 @@ It does two things:
 
 ```bash
 git clone <this-repo>
-python3 ffprof-skill/skills/firefox-profiler-diff/ffprof.py PROFILE.json.gz
-python3 ffprof-skill/skills/firefox-profiler-diff/ffprof.py BASELINE.json.gz CANDIDATE.json.gz
+python3 ffprof-skill/skills/ffprof/ffprof.py PROFILE.json.gz
+python3 ffprof-skill/skills/ffprof/ffprof.py BASELINE.json.gz CANDIDATE.json.gz
 ```
 
 Common flags: `--top N` (default 20), `--thread NAME` (substring match on thread or process name).
@@ -34,10 +34,10 @@ Copy or symlink the skill directory into your skills folder:
 
 ```bash
 # Personal install (Claude Code)
-ln -s "$PWD/skills/firefox-profiler-diff" ~/.claude/skills/firefox-profiler-diff
+ln -s "$PWD/skills/ffprof" ~/.claude/skills/ffprof
 
 # Or copy
-cp -r skills/firefox-profiler-diff ~/.claude/skills/
+cp -r skills/ffprof ~/.claude/skills/
 ```
 
 After Claude Code's next session start, the skill auto-registers and Claude will invoke it whenever
@@ -62,7 +62,7 @@ types counted, long-task markers grouped, deltas sorted by absolute magnitude.
 
 ```
 skills/
-  firefox-profiler-diff/
+  ffprof/
     SKILL.md       # skill manifest + usage docs (loaded by Claude Code)
     ffprof.py      # the tool
 ```

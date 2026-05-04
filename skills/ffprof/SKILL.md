@@ -1,9 +1,9 @@
 ---
-name: firefox-profiler-diff
+name: ffprof
 description: Use when the user provides one or more Firefox performance profiles (`.json`, `.json.gz`, files from `profiler.firefox.com`, or files matching `Firefox * profile.json*`) and asks to summarize, analyze, compare, or diff them. Symptoms include phrases like "compare these profiles", "what got slower", "diff these traces", "look at this perf capture".
 ---
 
-# Firefox Profiler Diff
+# ffprof — Firefox profile parser & diff
 
 ## Overview
 
@@ -26,10 +26,10 @@ The tool lives next to this `SKILL.md`. The skill brief gives you the base direc
 
 ```bash
 # Single profile summary
-python3 ~/.claude/skills/firefox-profiler-diff/ffprof.py PROFILE.json.gz
+python3 ~/.claude/skills/ffprof/ffprof.py PROFILE.json.gz
 
 # Diff (baseline first, candidate second)
-python3 ~/.claude/skills/firefox-profiler-diff/ffprof.py BASELINE.json.gz CANDIDATE.json.gz
+python3 ~/.claude/skills/ffprof/ffprof.py BASELINE.json.gz CANDIDATE.json.gz
 
 # Common flags
 --top N             # Top-N rows in tables (default 20). Use 5–8 to keep output tight.
